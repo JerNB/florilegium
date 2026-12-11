@@ -1,0 +1,12 @@
+# The tool only: a user's own material lives in their workspace folder, outside this repo.
+# examples/ is a demo workspace that keeps only Codex-generated pieces and their layouts.
+examples/src/
+examples/ext/
+examples/out/
+examples/.cache/
+examples/layouts/.history/
+
+# in case a workspace is ever pointed inside the repo
+workspace/
+__pycache__/
+*.pyc

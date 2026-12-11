@@ -1,0 +1,4 @@
+{"version":"0.0.1","configurations":[
+ {"name":"collage-studio","runtimeExecutable":"python","runtimeArgs":["scripts/studio/server.py","8765"],"port":8765},
+ {"name":"collage-studio-examples","runtimeExecutable":"python","runtimeArgs":["scripts/studio/server.py","8766","--workspace","examples"],"port":8766}
+]}

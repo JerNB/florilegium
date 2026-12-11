@@ -1,0 +1,126 @@
+{
+ "name": "g_siesta",
+ "canvas": [
+  1600,
+  2400
+ ],
+ "paper": "#F0E8DC",
+ "grade": {
+  "shadows": "#3B2E26",
+  "highlights": "#FFF1DF",
+  "amt": 0.1
+ },
+ "elements": [
+  {
+   "type": "ghost",
+   "x": 865.0,
+   "y": 1155.0,
+   "w": 1320,
+   "h": 1710,
+   "angle": 0,
+   "alpha": 80,
+   "id": "ghost",
+   "locked": true
+  },
+  {
+   "type": "panel",
+   "x": 765.0,
+   "y": 1165.0,
+   "w": 1310,
+   "h": 1530,
+   "angle": 0,
+   "color": "#D6B590",
+   "id": "panel",
+   "locked": true
+  },
+  {
+   "type": "print",
+   "src": "gen/a_piazza.png",
+   "x": 600,
+   "y": 440,
+   "w": 900,
+   "angle": -3.5,
+   "lift": 1.0,
+   "ops": [
+    [
+     "border",
+     20,
+     "#F6F0E4"
+    ]
+   ],
+   "id": "print:a_piazza",
+   "locked": false
+  },
+  {
+   "type": "cut",
+   "src": "gen/a_fresco.png",
+   "x": 380,
+   "y": 1010,
+   "w": 520,
+   "angle": -7,
+   "lift": 0.5,
+   "margin": 0,
+   "seed": 0,
+   "id": "cut:a_fresco",
+   "locked": false
+  },
+  {
+   "type": "print",
+   "src": "gen/a_shutters.png",
+   "x": 1090,
+   "y": 1150,
+   "w": 700,
+   "angle": 2,
+   "lift": 1.2,
+   "ops": [
+    [
+     "border",
+     20,
+     "#F6F0E4"
+    ]
+   ],
+   "id": "print:a_shutters",
+   "locked": false
+  },
+  {
+   "type": "cut",
+   "src": "gen/a_bust.png",
+   "x": 560,
+   "y": 1530,
+   "w": 600,
+   "angle": -3,
+   "lift": 1.1,
+   "margin": 0,
+   "seed": 0,
+   "id": "cut:a_bust",
+   "locked": false
+  },
+  {
+   "type": "cut",
+   "src": "gen/a_lemons.png",
+   "x": 1245,
+   "y": 1995,
+   "w": 400,
+   "angle": 9,
+   "lift": 0.6,
+   "margin": 7,
+   "seed": 2,
+   "id": "cut:a_lemons",
+   "locked": false
+  },
+  {
+   "type": "cut",
+   "src": "gen/a_letter.png",
+   "x": 560,
+   "y": 2150,
+   "w": 520,
+   "angle": -2.5,
+   "lift": 0.45,
+   "margin": 0,
+   "seed": 0,
+   "id": "cut:a_letter",
+   "locked": false
+  }
+ ],
+ "notes": []
+}

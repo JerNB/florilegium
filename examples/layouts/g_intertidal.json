@@ -1,0 +1,123 @@
+{
+ "name": "g_intertidal",
+ "canvas": [
+  1600,
+  2400
+ ],
+ "paper": "#F0E8DC",
+ "grade": {
+  "shadows": "#26343A",
+  "highlights": "#F4F7F2",
+  "amt": 0.08
+ },
+ "elements": [
+  {
+   "type": "ghost",
+   "x": 865,
+   "y": 1155,
+   "w": 1320,
+   "h": 1710,
+   "angle": 0,
+   "alpha": 80,
+   "id": "ghost",
+   "locked": true
+  },
+  {
+   "type": "panel",
+   "x": 765,
+   "y": 1165,
+   "w": 1310,
+   "h": 1530,
+   "angle": 0,
+   "color": "#D6B590",
+   "id": "panel",
+   "locked": true
+  },
+  {
+   "type": "print",
+   "src": "gen/b_lido.png",
+   "x": 600,
+   "y": 440,
+   "w": 900,
+   "angle": -3.5,
+   "lift": 1,
+   "ops": [
+    [
+     "border",
+     20,
+     "#F3F3EE"
+    ]
+   ],
+   "id": "print:b_lido",
+   "locked": false
+  },
+  {
+   "type": "cut",
+   "src": "gen/b_chart.png",
+   "x": 420,
+   "y": 1040,
+   "w": 560,
+   "angle": -6,
+   "lift": 0.5,
+   "margin": 0,
+   "seed": 0,
+   "id": "cut:b_chart",
+   "locked": false
+  },
+  {
+   "type": "print",
+   "src": "gen/b_diver.png",
+   "x": 1090,
+   "y": 1150,
+   "w": 700,
+   "angle": 2.5,
+   "lift": 1.2,
+   "ops": [],
+   "id": "print:b_diver",
+   "locked": false
+  },
+  {
+   "type": "cut",
+   "src": "gen/b_hand.png",
+   "x": 560,
+   "y": 1500,
+   "w": 540,
+   "angle": -8,
+   "lift": 1.1,
+   "margin": 0,
+   "seed": 0,
+   "id": "cut:b_hand",
+   "locked": false
+  },
+  {
+   "type": "cut",
+   "src": "gen/b_coral.png",
+   "x": 1250,
+   "y": 2000,
+   "w": 420,
+   "angle": 6,
+   "lift": 0.6,
+   "margin": 7,
+   "seed": 4,
+   "id": "cut:b_coral",
+   "locked": false
+  },
+  {
+   "type": "cut",
+   "src": "gen/b_shell.png",
+   "x": 360,
+   "y": 2090,
+   "w": 270,
+   "angle": -12,
+   "lift": 0.6,
+   "margin": 0,
+   "seed": 0,
+   "id": "cut:b_shell",
+   "locked": false
+  }
+ ],
+ "notes": [],
+ "paper_style": {
+  "kind": "plain"
+ }
+}

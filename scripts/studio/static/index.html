@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>Collage Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <div class="grp">
+    <span class="logo">◧</span>
+    <select id="layoutSel" title="切换拼贴"></select>
+    <button id="btnSaveAs" class="ghostbtn" title="把当前拼贴另存为一份新的">另存为</button>
+  </div>
+  <div class="grp">
+    <div class="seg" id="tools">
+      <button data-tool="move" title="移动 / 选择 (V)">↖ 移动</button>
+      <button data-tool="note" title="备注：点画布任意处留言 (N)">✎ 备注</button>
+    </div>
+    <button id="btnUndo" class="icon" title="撤销 (Ctrl+Z)">↶</button>
+    <button id="btnRedo" class="icon" title="重做 (Ctrl+Shift+Z)">↷</button>
+    <button id="btnCover" class="toggle" title="在专辑位置显示封面" hidden>♪ 封面</button>
+  </div>
+  <div class="grp">
+    <div class="zoom">
+      <button id="zoomOut" class="icon" title="缩小 (Ctrl+滚轮)">−</button>
+      <button id="zoomVal" class="zv" title="适应窗口 (Ctrl+0)">30%</button>
+      <button id="zoomIn" class="icon" title="放大 (Ctrl+滚轮)">+</button>
+    </div>
+    <span id="save" data-state="saved">已保存</span>
+    <button id="btnRender" class="primary" title="用完整纸纹与阴影渲染高清成品">渲染成品</button>
+  </div>
+</header>
+<main>
+  <section id="viewport">
+    <div id="board">
+      <div id="stage"></div>
+      <div id="overlay">
+        <div id="guideV" class="guide v" hidden></div>
+        <div id="guideH" class="guide h" hidden></div>
+        <div id="selbox" hidden>
+          <div class="h c nw" data-h="nw"></div><div class="h c ne" data-h="ne"></div>
+          <div class="h c sw" data-h="sw"></div><div class="h c se" data-h="se"></div>
+          <div class="h rot" data-h="rot" title="拖动旋转（Shift 每次 15°）"></div>
+        </div>
+        <div id="pins"></div>
+        <div id="ftb" hidden>
+          <button data-a="dup" title="复制 (Ctrl+D)">复制</button>
+          <button data-a="up" title="上移一层 (])">上移</button>
+          <button data-a="down" title="下移一层 ([)">下移</button>
+          <button data-a="replace" title="从素材库换一张图">替换</button>
+          <button data-a="note" title="在这张上留备注">备注</button>
+          <button data-a="del" class="danger" title="删除 (Delete)">删除</button>
+        </div>
+      </div>
+    </div>
+    <div id="hud" hidden></div>
+    <div id="modeHint" hidden>备注模式：点画布上任意位置留言 · Esc 退出</div>
+  </section>
+  <aside id="side">
+    <nav id="tabs">
+      <button data-tab="props">属性</button>
+      <button data-tab="bg">背景</button>
+      <button data-tab="assets">素材</button>
+      <button data-tab="layers">图层</button>
+      <button data-tab="notes">备注 <span id="noteBadge" class="badge" hidden></span></button>
+    </nav>
+    <div id="panel"></div>
+  </aside>
+</main>
+<div id="notepop" hidden>
+  <div class="np-head"><span id="npTitle"></span><button id="npClose" class="icon" title="关闭 (Esc)">×</button></div>
+  <div id="npReply" hidden></div>
+  <textarea id="npText" placeholder="写下你的想法：这张再小一点 / 换更暗的素材 / 这里太空了…"></textarea>
+  <div class="np-foot">
+    <label><input type="checkbox" id="npDone"> 已处理</label>
+    <button id="npDelete" class="ghostbtn danger">删除</button>
+  </div>
+</div>
+<div id="modal" hidden>
+  <div class="m-card">
+    <div class="m-head"><span id="mTitle">成品</span><button id="mClose" class="icon">×</button></div>
+    <div id="mBody"></div>
+  </div>
+</div>
+<div id="toasts"></div>
+<script src="app.js"></script>
+</body>
+</html>
